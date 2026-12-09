@@ -1,6 +1,16 @@
 # Changelog 
 
-[Unreleased changes](https://github.com/rapidez/mollie/compare/5.0.0...master)
+[Unreleased changes](https://github.com/rapidez/mollie/compare/5.0.1...5.0.1)
+## [5.0.1](https://github.com/rapidez/mollie/releases/tag/5.0.1) - 2026-12-09
+
+### Changed
+
+- Release workflow (7b5930a)
+- Use the changelog workflow from rapidez/workflows (f65ed0f)
+- Updated payment logos (#22)
+
+
+
 ## [5.0.0](https://github.com/rapidez/mollie/releases/tag/5.0.0) - 2026-04-30
 
 ### Changed
